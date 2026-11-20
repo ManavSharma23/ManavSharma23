@@ -3,10 +3,6 @@
 🎓 **B.Tech in Computer Science & Engineering**  
 💻 **Full-Stack, Backend & Applied AI Engineer**  
 📍 Delhi, India  
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ManavSharma23)
-[![Email](https://img.shields.io/badge/Email-info.manavsharma2302%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:info.manavsharma2302@gmail.com)
-
 ---
 
 ## 🚀 About Me
@@ -53,13 +49,13 @@
 
 ## 📌 Featured Projects
 
-### 🚨 [Real-Time Fall Detection System (MediaPipe + LSTM)](https://github.com/ManavSharma23/fall-detection)
-*Spatial-temporal fall detection system using human skeletal kinematics and recursive neural networks for live video inference.*
-- **Skeletal Landmark Extraction:** Uses Google MediaPipe Pose to capture 33 3D skeletal keypoints in real time ($33 \times 3 = 99$ spatial features per frame) with low edge latency.
-- **2-Layer LSTM Network:** Processes a 30-frame temporal sliding window (~1 sec at 30 FPS) with two stacked 128-unit LSTM layers and 0.3 dropout to distinguish normal daily locomotion from sudden fall transitions.
-- **Coordinate-Invariant Pipeline:** Normalizes frame sequences via mean-standard deviation scaling and applies a $1.3\times$ weighted `CrossEntropyLoss` to counter class imbalance and minimize critical false negatives.
-- **Dual-Mode CLI:** Supports dynamic training with confusion matrix / classification report generation as well as real-time webcam demo inference.
-- **Tech Stack:** `Python 3.8+`, `PyTorch`, `Google MediaPipe`, `OpenCV`, `NumPy`, `Scikit-learn`.
+### 🌉 Plate Girder Analysis & Visualization (FOSSEE – IIT Bombay)
+*Structural engineering analysis and load envelope extraction pipeline built with Python and OpenSeesPy.*
+- Post-processed finite element bridge simulations to compute shear, axial force, bending moment, and deflection envelopes.
+- Implemented breadth-first search (BFS) girder detection algorithms and automated grillage structural connectivity reconstruction.
+- Handled dynamic IRC:6 moving-load trace extractions and vehicle envelope computations.
+- Automated engineering report generation via LaTeX and interactive visualization via Plotly and Matplotlib.
+- **Tech Stack:** `Python`, `OpenSeesPy`, `Plotly`, `Matplotlib`, `LaTeX`, `Pytest`.
 
 ---
 
@@ -84,18 +80,30 @@
 
 ---
 
-### 🌉 Plate Girder Analysis & Visualization (FOSSEE – IIT Bombay)
-*Structural engineering analysis and load envelope extraction pipeline built with Python and OpenSeesPy.*
-- Post-processed finite element bridge simulations to compute shear, axial force, bending moment, and deflection envelopes.
-- Implemented breadth-first search (BFS) girder detection algorithms and automated grillage structural connectivity reconstruction.
-- Handled dynamic IRC:6 moving-load trace extractions and vehicle envelope computations.
-- Automated engineering report generation via LaTeX and interactive visualization via Plotly and Matplotlib.
-- **Tech Stack:** `Python`, `OpenSeesPy`, `Plotly`, `Matplotlib`, `LaTeX`, `Pytest`.
+### 🚨 [Real-Time Fall Detection System (MediaPipe + LSTM)](https://github.com/ManavSharma23/fall-detection)
+*Spatial-temporal fall detection system using human skeletal kinematics and recursive neural networks for live video inference.*
+- **Skeletal Landmark Extraction:** Uses Google MediaPipe Pose to capture 33 3D skeletal keypoints in real time ($33 \times 3 = 99$ spatial features per frame) with low edge latency.
+- **2-Layer LSTM Network:** Processes a 30-frame temporal sliding window (~1 sec at 30 FPS) with two stacked 128-unit LSTM layers and 0.3 dropout to distinguish normal daily locomotion from sudden fall transitions.
+- **Coordinate-Invariant Pipeline:** Normalizes frame sequences via mean-standard deviation scaling and applies a $1.3\times$ weighted `CrossEntropyLoss` to counter class imbalance and minimize critical false negatives.
+- **Dual-Mode CLI:** Supports dynamic training with confusion matrix / classification report generation as well as real-time webcam demo inference.
+- **Tech Stack:** `Python 3.8+`, `PyTorch`, `Google MediaPipe`, `OpenCV`, `NumPy`, `Scikit-learn`.
+
+---
+
+## 🌍 Open Source Contributions
+
+### [ospgrillage — Open Source Contributor](https://github.com/MonashSmartStructures/ospgrillage/releases/tag/v0.4.1)[span_0](start_span)[span_0](end_span)
+
+- **Bug Fix (#131):** Fixed `start_edge` and `end_edge` node extraction across multiple edge groups[span_1](start_span)[span_1](end_span).
+- Contributed a fix included in the **`MonashSmartStructures/ospgrillage` v0.4.1** release (`v0.4.0...v0.4.1`)[span_2](start_span)[span_2](end_span)[span_3](start_span)[span_3](end_span).
+- Recognised under **New Contributors** for making a first contribution via **#131**[span_4](start_span)[span_4](end_span).
+
+**Release:** [v0.4.1 on GitHub](https://github.com/MonashSmartStructures/ospgrillage/releases/tag/v0.4.1)[span_5](start_span)[span_5](end_span)  
+**Technology:** `Python`, `OpenSeesPy`, `Structural Engineering`
 
 ---
 
 ## 📬 Connect With Me
 
 - **Email:** [info.manavsharma2302@gmail.com](mailto:info.manavsharma2302@gmail.com)
-- **GitHub:** [@ManavSharma23](https://github.com/ManavSharma23)
 - **Location:** Delhi, India
