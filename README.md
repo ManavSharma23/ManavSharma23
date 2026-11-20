@@ -92,14 +92,15 @@
 
 ## 🌍 Open Source Contributions
 
-### [ospgrillage — Open Source Contributor](https://github.com/MonashSmartStructures/ospgrillage/releases/tag/v0.4.1)[span_0](start_span)[span_0](end_span)
+### [ospgrillage — Open Source Contributor](https://github.com/MonashSmartStructures/ospgrillage/releases/tag/v0.4.1)
 
 - **Bug Fix (#131):** Fixed `start_edge` and `end_edge` node extraction across multiple edge groups
 - Contributed a fix included in the **`MonashSmartStructures/ospgrillage` v0.4.1** release (`v0.4.0...v0.4.1`)
 - Recognised under **New Contributors** for making a first contribution via **#131**
 
-**Release:** [v0.4.1 on GitHub](https://github.com/MonashSmartStructures/ospgrillage/releases/tag/v0.4.1) 
-**Technology:** `Python`, `OpenSeesPy`, `Structural Engineering`
+**Contribution:** [#131](https://github.com/MonashSmartStructures/ospgrillage/pull/131)  
+**Release:** [v0.4.1 on GitHub](https://github.com/MonashSmartStructures/ospgrillage/releases/tag/v0.4.1)  
+**Technology:** `Python`
 
 ---
 
