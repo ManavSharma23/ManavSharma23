@@ -7,10 +7,10 @@
 
 ## 🚀 About Me
 
-- 🔭 Building high-concurrency backend architectures, real-time WebSocket game engines, and applied computer vision models.
-- 💡 Deeply interested in spatial-temporal deep learning (LSTM/GCN), transactional systems, and heuristic search algorithms (`0x88` alpha-beta).
-- 🛠️ Hands-on engineering with Python, PyTorch, MediaPipe, TypeScript, React, Node.js, Socket.IO, Prisma, Tailwind CSS, and OpenSeesPy.
-- 🤝 Actively collaborating on Full-Stack, Real-Time Multiplayer, Machine Learning, and Computer Vision projects.
+- 🔭 Designing concurrent backend architectures, stateful WebSocket applications, applied computer vision pipelines, and modular web systems.
+- 💡 Focused on spatial-temporal deep learning (LSTM/GCN), transactional systems, authoritative multiplayer state engines, and heuristic search algorithms.
+- 🛠️ Core stack: Python, TypeScript, Node.js, React, Express.js, Socket.IO, Prisma, PyTorch, MediaPipe, and OpenSeesPy.
+- 🤝 Open to collaboration across Backend Engineering, Full-Stack Systems, Machine Learning, and Computer Vision.
 
 ---
 
@@ -33,10 +33,10 @@
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
 ### 🌐 Full-Stack, Real-Time & Web Engineering
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
@@ -44,7 +44,7 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-### 🛠️ Databases, Validation, Testing & Tools
+### 🛠️ Databases, Validation & Testing
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
@@ -77,18 +77,14 @@
 
 ---
 
-### ⚔️ [TwoRivals — Real-Time 1v1 Multiplayer Game Arena](https://github.com/ManavSharma23/TwoRivals)
-
-[![Play Live on Render](https://img.shields.io/badge/⚡_ENTER_THE_ARENA-tworivals.onrender.com-32E6C5?style=for-the-badge&labelColor=0D1110)](https://tworivals.onrender.com/) [![Source Code](https://img.shields.io/badge/GitHub-Source_Repo-141918?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1110)](https://github.com/ManavSharma23/TwoRivals)
-
-> *Zero logins. Zero downloads. Challenge a friend with an invite link, match strangers live, or face **AtlasBot** AI — [step into TwoRivals now →](https://tworivals.onrender.com/)*
-
-*Full-stack monorepo (`client` / `server` / `shared`) powering 10 real-time head-to-head strategy, puzzle, and tabletop card games over Socket.IO.*
-- **10 Distinct Multiplayer Games:** Features **Clash of Pantheons** (54 Mythic Deities, 14 single-use Relics, 6-class advantage wheel & Sudden Death), **Blitz Chess (2+1)**, **Wordle Race**, **Mini Battleship**, **Rock Paper Scissors**, **Connect 4**, **Dots & Boxes**, **Greed Dice**, **Matching Fruit**, and **Tic-Tac-Toe**.
-- **Tactical Veto & Ban Draft Series:** Esports-style turn-based Ban/Pick draft across Bo1, Bo3, and Bo5 formats with live countdown clocks, Rival Chat, quick-emotes, and session rematches.
-- **Custom ~1800 Elo Chess AI (`AtlasBot`):** Engineered an authoritative server-side `0x88` alpha-beta search engine with transposition tables and quiescence search, paired with adaptive bot heuristics across all 10 titles.
-- **Real-Time Hardening & Matchmaking:** Instant Quick Match pairing, 6-character private room codes with shareable URL auto-join, Zod-validated WebSocket payloads, rate limiting, and `3s` disconnect forfeit recovery.
-- **Procedural Audio & 60fps Motion:** Synthesized Web Audio sound effects paired with Framer Motion choreography across desktop and mobile viewports (verified with 45 Vitest unit tests across 4 suites).
+### ⚔️ [TwoRivals — Real-Time 1v1 Multiplayer Platform](https://github.com/ManavSharma23/TwoRivals) · [Live Application](https://tworivals.onrender.com/)
+*Full-stack TypeScript monorepo (`client` / `server` / `shared`) providing low-latency, session-based 1v1 competitive gameplay over WebSockets without requiring user registration.*
+- **Game Suite & Match Formats:** Built 10 real-time two-player titles—**Clash of Pantheons** (54-card deck, 14 single-use relics, 7-step simultaneous resolution, sudden death), **Blitz Chess (2+1)**, **Wordle Race**, **Mini Battleship**, **Rock Paper Scissors**, **Connect 4**, **Dots & Boxes**, **Greed Dice**, **Matching Fruit**, and **Tic-Tac-Toe**—supporting standalone matches and turn-based **Bo1 / Bo3 / Bo5 Veto & Ban Draft** series.
+- **Authoritative Server & Fair-Play Isolation:** Prevented client-side tampering and information leaks through server-side move validation and per-player state projection (`getPlayerView`) to withhold hidden hands, fleet positions, and secret words until resolution.
+- **Matchmaking, Rooms & Fault Recovery:** Implemented a duplicate-safe public matchmaking queue, `crypto.randomBytes`-generated 6-character invite rooms with URL auto-join, and a **3-second disconnect grace window** that notifies the connected player, stops orchestrator timers, cleans up room state, and awards forfeit wins automatically.
+- **Custom Chess Engine (`AtlasBot`) & Bot Heuristics:** Engineered an authoritative `0x88` alpha-beta Chess engine with transposition tables and quiescence search, alongside game-specific bot controllers for solo play and queue fallback.
+- **Security, Transport & Privacy:** Enforced shared **Zod** payload validation on every Socket.IO event, HMAC-signed guest session tokens, token-bucket rate limiters across moves/chat/room creation, per-IP connection tracking, `helmet` CSP headers, and privacy-safe country badge resolution (without storing or broadcasting raw client IPs).
+- **UI Architecture, Testing & Deployment:** Delivered responsive desktop (`1024px+`) and mobile (`100dvh`) interfaces with React, Tailwind CSS, Framer Motion, Web Audio synthesis, live Rival Chat, **45 Vitest unit tests** (`4` suites), `/health` monitoring, and strict cache-control production serving on Render ([tworivals.onrender.com](https://tworivals.onrender.com/)).
 - **Tech Stack:** `TypeScript`, `React`, `Node.js`, `Express`, `Socket.IO`, `Tailwind CSS`, `Framer Motion`, `Zod`, `Vitest`, `Web Audio API`.
 
 ---
