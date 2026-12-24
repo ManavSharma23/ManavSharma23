@@ -68,14 +68,16 @@
 ---
 
 ### 🏥 [PulseCare — Clinical Appointment & Operations Platform](https://github.com/ManavSharma23/healthcare-appointment-manager)
-*Production-grade healthcare platform featuring 5 specialized role-based workspaces, atomic concurrency holds, and LLM clinical triages.*
-- **5 Role-Based Workspaces:** Tailored consoles for **Patient**, **Doctor**, **Admin**, **Clinical Insights & Analytics**, and an elevated **Super Admin / Developer Workstation**.
-- **Atomic Concurrency Hold Engine:** Implemented transactional 5-minute slot reservation locks to eliminate double-booking during checkout under parallel requests (verified with Vitest concurrent test suites).
-- **AI Pre-Visit Intake Triage:** Evaluates patient symptoms using structured LLM prompts to determine clinical urgency (`High`, `Medium`, `Low`), extract chief complaints, and formulate discussion points, backed by deterministic offline fallbacks.
-- **Clinical Governance & Automation:** Automated schedule conflict handling on doctor leave, dead-letter notification queue with manual retries, and searchable audit logs with 1-click CSV export.
-- **Tech Stack:** `TypeScript`, `Node.js`, `Prisma ORM`, `SQLite`, `Vitest`, `REST API`, `Google Calendar API`.
+*Full-stack clinical scheduling and operations platform featuring 5 role-based workspaces, PostgreSQL concurrency locks, transactional outbox delivery, and an interactive engineering showcase.*
+- **5 Role-Based Workspaces:** Tailored consoles for **Patient** (Forest Teal), **Doctor** (Clinical Blue), **Admin** (Dark Slate + Amber), **Live Insights & Analytics**, and an elevated **Super Admin** workstation (15-minute memory-only JWT).
+- **Atomic Concurrency Hold Engine:** PostgreSQL partial unique index (`uniq_doc_slot`) enforces 5-minute slot holds and eliminates double-bookings under parallel requests (verified with 20-request concurrent PostgreSQL tests in Vitest).
+- **Transactional Outbox & Worker:** Domain commits and notification/triage events share a single Prisma `$transaction`, drained asynchronously via `FOR UPDATE SKIP LOCKED` with retries and dead-letter recovery.
+- **Timezone-Aware Scheduling & Triage:** Anchors doctor shifts, lunch breaks, and leave conflict cascades in `CLINIC_TIMEZONE` (`Asia/Kolkata`), paired with Gemini LLM symptom triage and explicit **AI-generated** vs. **Rules-based fallback** labeling.
+- **Super Admin Root Governance:** 1-click booking maintenance kill-switch, live appointment force-cancel, outbox queue inspector/requeue, PII anonymization, global session revocation, config diff with rollback, and JSON compliance bundle export.
+- **Hardened Security & Verification:** `0 .innerHTML` DOM rendering, Helmet CSP, `httpOnly` refresh token rotation with reuse detection, patient-only public signup, tiered API rate limiting, and **30/30 passing Vitest tests** (unit, security routes, and Postgres concurrency).
+- **Interactive Engineering Showcase & Tech Stack:** Dedicated `/features`, `/lab` (live double-booking race), `/architecture`, `/security`, and `/design` pages. Built with `TypeScript`, `Node.js`, `Express 5`, `PostgreSQL`, `Prisma ORM`, `Vitest`, `Zod`, `Helmet`, and `Google Calendar API`.
 
----
+---  
 
 ### ⚔️ [TwoRivals — Real-Time 1v1 Multiplayer Platform](https://github.com/ManavSharma23/TwoRivals) · [Live Application (`tworivals.onrender.com`)](https://tworivals.onrender.com/)
 *Full-stack TypeScript monorepo (`client` / `server` / `shared`) providing low-latency, session-based 1v1 competitive gameplay over WebSockets without requiring user registration.*
