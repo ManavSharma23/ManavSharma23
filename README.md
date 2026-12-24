@@ -7,10 +7,10 @@
 
 ## 🚀 About Me
 
-- 🔭 Building high-concurrency backend architectures, applied computer vision models, and modular web applications.
-- 💡 Deeply interested in spatial-temporal deep learning (LSTM/GCN), transactional systems, and native Web APIs.
-- 🛠️ Hands-on engineering with Python, PyTorch, MediaPipe, TypeScript, Node.js, Prisma, and OpenSeesPy.
-- 🤝 Actively collaborating on Full-Stack, Machine Learning, and Computer Vision software projects.
+- 🔭 Building high-concurrency backend architectures, real-time WebSocket game engines, and applied computer vision models.
+- 💡 Deeply interested in spatial-temporal deep learning (LSTM/GCN), transactional systems, and heuristic search algorithms (`0x88` alpha-beta).
+- 🛠️ Hands-on engineering with Python, PyTorch, MediaPipe, TypeScript, React, Node.js, Socket.IO, Prisma, Tailwind CSS, and OpenSeesPy.
+- 🤝 Actively collaborating on Full-Stack, Real-Time Multiplayer, Machine Learning, and Computer Vision projects.
 
 ---
 
@@ -32,15 +32,23 @@
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
-### 🌐 Backend & Web Engineering
+### 🌐 Full-Stack, Real-Time & Web Engineering
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-### 🛠️ Databases, Testing & Tools
+### 🛠️ Databases, Validation, Testing & Tools
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
@@ -69,14 +77,19 @@
 
 ---
 
-### 🐉 [DragonSlayer RPG — Modular Web Adventure](https://github.com/ManavSharma23/DragonSlayer-Frontend-Project)
-*A dark-fantasy turn-based RPG web application engineered entirely in Vanilla JavaScript (ES6 Modules) with zero external UI frameworks.*
-- **Modular ES6 Architecture:** Clean separation of concerns across dedicated modules (`state.js`, `combat.js`, `ui.js`, `shop.js`, `audio.js`, `sprites.js`).
-- **Reactive State & Persistence:** Unidirectional reactive game state store with automated `localStorage` checkpoints for session resumption.
-- **Turn-Based Combat Engine:** Deterministic turn calculations with damage variance, shield blocking mitigation, multi-turn boss attack states, and real-time floating combat text.
-- **Armory Economy & Inventory:** Full-fledged store featuring gold-validated weapon/armor purchases, equipment slot management, and an interactive potion selection dialog.
-- **Web Audio API Synthesis:** Zero-download procedural 8-bit sound effects synthesized dynamically using browser oscillators and gain envelopes.
-- **Tech Stack:** `JavaScript (ES6 Modules)`, `HTML5`, `Vanilla CSS3`, `Web Audio API`, `Node.js (Native Test Runner)`.
+### ⚔️ [TwoRivals — Real-Time 1v1 Multiplayer Game Arena](https://github.com/ManavSharma23/TwoRivals)
+
+[![Play Live on Render](https://img.shields.io/badge/⚡_ENTER_THE_ARENA-tworivals.onrender.com-32E6C5?style=for-the-badge&labelColor=0D1110)](https://tworivals.onrender.com/) [![Source Code](https://img.shields.io/badge/GitHub-Source_Repo-141918?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1110)](https://github.com/ManavSharma23/TwoRivals)
+
+> *Zero logins. Zero downloads. Challenge a friend with an invite link, match strangers live, or face **AtlasBot** AI — [step into TwoRivals now →](https://tworivals.onrender.com/)*
+
+*Full-stack monorepo (`client` / `server` / `shared`) powering 10 real-time head-to-head strategy, puzzle, and tabletop card games over Socket.IO.*
+- **10 Distinct Multiplayer Games:** Features **Clash of Pantheons** (54 Mythic Deities, 14 single-use Relics, 6-class advantage wheel & Sudden Death), **Blitz Chess (2+1)**, **Wordle Race**, **Mini Battleship**, **Rock Paper Scissors**, **Connect 4**, **Dots & Boxes**, **Greed Dice**, **Matching Fruit**, and **Tic-Tac-Toe**.
+- **Tactical Veto & Ban Draft Series:** Esports-style turn-based Ban/Pick draft across Bo1, Bo3, and Bo5 formats with live countdown clocks, Rival Chat, quick-emotes, and session rematches.
+- **Custom ~1800 Elo Chess AI (`AtlasBot`):** Engineered an authoritative server-side `0x88` alpha-beta search engine with transposition tables and quiescence search, paired with adaptive bot heuristics across all 10 titles.
+- **Real-Time Hardening & Matchmaking:** Instant Quick Match pairing, 6-character private room codes with shareable URL auto-join, Zod-validated WebSocket payloads, rate limiting, and `3s` disconnect forfeit recovery.
+- **Procedural Audio & 60fps Motion:** Synthesized Web Audio sound effects paired with Framer Motion choreography across desktop and mobile viewports (verified with 45 Vitest unit tests across 4 suites).
+- **Tech Stack:** `TypeScript`, `React`, `Node.js`, `Express`, `Socket.IO`, `Tailwind CSS`, `Framer Motion`, `Zod`, `Vitest`, `Web Audio API`.
 
 ---
 
