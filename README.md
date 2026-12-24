@@ -79,7 +79,7 @@
 
 ---  
 
-### ⚔️ [TwoRivals — Real-Time 1v1 Multiplayer Platform](https://github.com/ManavSharma23/TwoRivals) · [Live Application (`tworivals.onrender.com`)](https://tworivals.onrender.com/)
+### ⚔️ [TwoRivals — Real-Time 1v1 Multiplayer Platform](https://github.com/ManavSharma23/TwoRivals) · [Live Application (`tworivals.onrender.com`)
 *Full-stack TypeScript monorepo (`client` / `server` / `shared`) providing low-latency, session-based 1v1 competitive gameplay over WebSockets without requiring user registration.*
 - **Game Suite & Draft Series:** Implemented 10 real-time games—**Clash of Pantheons** (54-card deck, 14 single-use relics, 7-step simultaneous resolution, `+18` Demolition, Sudden Death), **Blitz Chess (2+1)**, **Wordle Race**, **Mini Battleship**, **Rock Paper Scissors**, **Connect 4**, **Dots & Boxes**, **Greed Dice**, **Matching Fruit**, and **Tic-Tac-Toe**—playable as standalone matches or Bo1/Bo3/Bo5 Ban-Pick Veto series.
 - **Authoritative State & Animation Isolation:** Prevented tampering and hidden-data leaks with server-side move validation and per-player state projection (`getPlayerView`), while decoupling multi-stage client animations into snapshot-keyed finite state machines so rapid `state_update` packets never cut off card reveals.
