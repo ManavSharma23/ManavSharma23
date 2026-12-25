@@ -67,7 +67,7 @@
 
 ---
 
-### 🏥 [PulseCare — Clinical Appointment & Operations Platform](https://github.com/ManavSharma23/healthcare-appointment-manager) · [Live Application](https://pulsecare-demo.onrender.com)
+### 🏥 [PulseCare — Clinical Appointment & Operations Platform](https://github.com/ManavSharma23/healthcare-appointment-manager) · [Live Application](https://pulsecare-demo-gjkt.onrender.com)
 *Full-stack clinical scheduling and operations platform featuring 5 role-based workspaces, PostgreSQL concurrency locks, transactional outbox delivery, and an interactive engineering showcase.*
 - **5 Role-Based Workspaces:** Tailored consoles for **Patient** (Forest Teal), **Doctor** (Clinical Blue), **Admin** (Dark Slate + Amber), **Live Insights & Analytics**, and an elevated **Super Admin** workstation (15-minute memory-only JWT).
 - **Atomic Concurrency Hold Engine:** PostgreSQL partial unique index (`uniq_doc_slot`) enforces 5-minute slot holds and eliminates double-bookings under parallel requests (verified with 20-request concurrent PostgreSQL tests in Vitest).
