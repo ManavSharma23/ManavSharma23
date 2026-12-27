@@ -90,13 +90,14 @@
 
 ---
 
-### 🚨 [Real-Time Fall Detection System (MediaPipe + LSTM)](https://github.com/ManavSharma23/fall-detection)
-*Spatial-temporal fall detection system using human skeletal kinematics and recursive neural networks for live video inference.*
-- **Skeletal Landmark Extraction:** Uses Google MediaPipe Pose to capture 33 3D skeletal keypoints in real time ($33 \times 3 = 99$ spatial features per frame) with low edge latency.
-- **2-Layer LSTM Network:** Processes a 30-frame temporal sliding window (~1 sec at 30 FPS) with two stacked 128-unit LSTM layers and 0.3 dropout to distinguish normal daily locomotion from sudden fall transitions.
-- **Coordinate-Invariant Pipeline:** Normalizes frame sequences via mean-standard deviation scaling and applies a $1.3\times$ weighted `CrossEntropyLoss` to counter class imbalance and minimize critical false negatives.
-- **Dual-Mode CLI:** Supports dynamic training with confusion matrix / classification report generation as well as real-time webcam demo inference.
-- **Tech Stack:** `Python 3.8+`, `PyTorch`, `Google MediaPipe`, `OpenCV`, `NumPy`, `Scikit-learn`.
+### 🚆 [RailView — 2D Coach Explorer & Segment Reservation Engine](https://github.com/ManavSharma23/RailGrid) · [Live Application](https://railview-xi.vercel.app)
+*High-integrity Indian Railways coach blueprint and multi-stop segment reservation platform featuring transactional row-level locking, route-timeline availability inspection, and a live 20-thread concurrency race simulator.*
+- **Multi-Stop Segment Inventory & Inspector:** Models partial-route berth availability using interval-overlap math (`ex_from < req_to AND ex_to > req_from`) with a leg-by-leg **Route Segment Availability** timeline in the Seat Inspector so non-overlapping journeys can share the same physical berth.
+- **ACID Row-Level Locking & Race Simulator:** Two-stage 5-minute temporary seat holds (`seat_locks`) and PNR confirmation protected by `SELECT ... FOR UPDATE` transactions on PostgreSQL (Neon) / MySQL 8.0, verified via an interactive **20-Thread Race Simulator** (`1` confirmed, `19 × 409 Conflict`) and **14/14 passing `pytest` tests**.
+- **Programmatic 2D Coach Blueprints:** Generates spatial bay and compartment layouts for `1A` (Coupe/Cabins, 18 berths), `2A` (46 berths with Bay 8 half-bay), `3A`/`3E`/`SL` (72 berths), and `CC`/`EC` (`3+2` Chair Car rows, 78 seats) with washroom proximity, charging-socket, and emergency-window indicators plus a stateless `GET /api/coaches/lookup` tool.
+- **Smart Group Recommender & Route UX:** Weighted bay/cluster scoring for group adjacency, senior-citizen lower-berth placement, and quiet mid-coach bays, paired with interactive route-timeline station pickers, single-month calendar selection, and a cache-aside train loader across 14 Indian trains.
+- **Auth & Cloud Deployment:** `HS256` PyJWT + `bcrypt` authentication with 1-click Demo Traveler access (`demo@railview.in`), foreign-PNR cancellation protection (`403`), pooled TLS DB connectivity, and unified FastAPI + Vite deployment on **Vercel Services + Neon Postgres**.
+- **Tech Stack:** `Python`, `FastAPI`, `SQLAlchemy 2.0`, `PostgreSQL (Neon)`, `MySQL 8.0`, `PyJWT`, `React 18`, `TypeScript`, `Zustand`, `Tailwind CSS`, `Vite`, `Pytest`.
 
 ---
 
